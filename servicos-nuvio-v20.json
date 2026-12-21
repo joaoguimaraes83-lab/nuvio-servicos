@@ -1,0 +1,772 @@
+[
+  {
+    "id": "collection-servicos",
+    "title": "Serviços",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "folder-servico-netflix",
+        "title": "Netflix",
+        "description": "Filmes e séries disponíveis no Netflix (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-netflix-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8|1796",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-netflix-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "8|1796",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-netflix-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8|1796",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-netflix-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "8|1796",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/netflix.webp?v=20"
+      },
+      {
+        "id": "folder-servico-disney",
+        "title": "Disney+",
+        "description": "Filmes e séries disponíveis no Disney+ (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-disney-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-disney-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-disney-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-disney-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/disney.webp?v=20"
+      },
+      {
+        "id": "folder-servico-apple",
+        "title": "Apple TV+",
+        "description": "Filmes e séries disponíveis no Apple TV+ (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-apple-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-apple-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-apple-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-apple-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/apple.webp?v=20"
+      },
+      {
+        "id": "folder-servico-hulu",
+        "title": "Hulu",
+        "description": "Filmes e séries disponíveis no Hulu (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-hulu-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-hulu-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-hulu-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-hulu-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/hulu.webp?v=20"
+      },
+      {
+        "id": "folder-servico-hbomax",
+        "title": "HBO Max",
+        "description": "Filmes e séries disponíveis no HBO Max (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-hbomax-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "1899|1825",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-hbomax-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "1899|1825",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-hbomax-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "1899|1825",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-hbomax-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "1899|1825",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/hbomax.webp?v=20"
+      },
+      {
+        "id": "folder-servico-prime",
+        "title": "Prime Video",
+        "description": "Filmes e séries disponíveis no Prime Video (PT), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-prime-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "9|119",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-prime-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "9|119",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-prime-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "9|119",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-prime-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "9|119",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/prime.webp?v=20"
+      },
+      {
+        "id": "folder-servico-paramount",
+        "title": "Paramount+",
+        "description": "Filmes e séries disponíveis no Paramount+ (US), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-paramount-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-paramount-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-paramount-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-paramount-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/paramount.webp?v=20"
+      },
+      {
+        "id": "folder-servico-skyshowtime",
+        "title": "SkyShowtime",
+        "description": "Filmes e séries disponíveis no SkyShowtime (PT), dados TMDB.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-skyshowtime-filmes-populares",
+            "title": "Filmes populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "1773",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes populares",
+            "name": "Filmes populares"
+          },
+          {
+            "id": "src-skyshowtime-filmes-novos",
+            "title": "Filmes novos",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "withWatchProviders": "1773",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Filmes novos",
+            "name": "Filmes novos"
+          },
+          {
+            "id": "src-skyshowtime-series-populares",
+            "title": "Séries populares",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "1773",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries populares",
+            "name": "Séries populares",
+            "sortHow": "asc"
+          },
+          {
+            "id": "src-skyshowtime-series-novas",
+            "title": "Séries novas",
+            "provider": "tmdb",
+            "mediaType": "TV",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "first_air_date.desc",
+            "filters": {
+              "withWatchProviders": "1773",
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 1
+            },
+            "genre": "Séries novas",
+            "name": "Séries novas",
+            "sortHow": "asc"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/skyshowtime.webp?v=20"
+      },
+      {
+        "id": "folder-estreias-cinema",
+        "title": "Estreias de Cinema",
+        "description": "Filmes recentes de cinema, dados TMDB. Atualização automática: ordenado pelos lançamentos mais recentes, sem datas fixas; pode aparecer algum filme anunciado ainda por estrear.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-estreias-em-cartaz",
+            "title": "Em cartaz",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 50
+            },
+            "genre": "Em cartaz",
+            "name": "Em cartaz"
+          },
+          {
+            "id": "src-estreias-recentes",
+            "title": "Estreias recentes",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "primary_release_date.desc",
+            "filters": {
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 10
+            },
+            "genre": "Estreias recentes",
+            "name": "Estreias recentes"
+          },
+          {
+            "id": "src-estreias-populares",
+            "title": "Mais populares",
+            "provider": "tmdb",
+            "mediaType": "MOVIE",
+            "tmdbSourceType": "DISCOVER",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "watchRegion": "PT",
+              "withoutGenres": "99",
+              "voteCountGte": 100
+            },
+            "genre": "Mais populares",
+            "name": "Mais populares"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/estreias.webp?v=20"
+      },
+      {
+        "id": "folder-servico-cotonet",
+        "title": "TugaPlay",
+        "description": "Filmes e séries animados com dobragem em português de Portugal, catálogos do addon Cotonet.",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "focusGlowEnabled": true,
+        "sources": [
+          {
+            "id": "src-cotonet-filmes-recentes",
+            "title": "Filmes recentes",
+            "provider": "addon",
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_recentes",
+            "name": "Filmes recentes",
+            "genre": "Filmes recentes"
+          },
+          {
+            "id": "src-cotonet-filmes-avaliacao",
+            "title": "Filmes melhor avaliação",
+            "provider": "addon",
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_avaliacao",
+            "name": "Filmes melhor avaliação",
+            "genre": "Filmes melhor avaliação"
+          },
+          {
+            "id": "src-cotonet-filmes-todos",
+            "title": "Filmes todos",
+            "provider": "addon",
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_todos",
+            "name": "Filmes todos",
+            "genre": "Filmes todos"
+          },
+          {
+            "id": "src-cotonet-series-recentes",
+            "title": "Séries recentes",
+            "provider": "addon",
+            "addonId": "org.cotonet.addon",
+            "type": "series",
+            "catalogId": "cotonet_series_recentes",
+            "name": "Séries recentes",
+            "genre": "Séries recentes"
+          },
+          {
+            "id": "src-cotonet-series-todas",
+            "title": "Séries todas",
+            "provider": "addon",
+            "addonId": "org.cotonet.addon",
+            "type": "series",
+            "catalogId": "cotonet_series_todas",
+            "name": "Séries todas",
+            "genre": "Séries todas"
+          }
+        ],
+        "catalogSources": [
+          {
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_recentes"
+          },
+          {
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_avaliacao"
+          },
+          {
+            "addonId": "org.cotonet.addon",
+            "type": "movie",
+            "catalogId": "cotonet_todos"
+          },
+          {
+            "addonId": "org.cotonet.addon",
+            "type": "series",
+            "catalogId": "cotonet_series_recentes"
+          },
+          {
+            "addonId": "org.cotonet.addon",
+            "type": "series",
+            "catalogId": "cotonet_series_todas"
+          }
+        ],
+        "coverImageUrl": "https://raw.githubusercontent.com/joaoguimaraes83-lab/nuvio-servicos/refs/heads/main/tiles-v18/cotonet.webp?v=20"
+      }
+    ]
+  }
+]
